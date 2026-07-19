@@ -1,2 +1,2 @@
-# machine-learning
-Machine Learning projects
+# awesome-machine-learning
+Compilation of Machine Learning projects
